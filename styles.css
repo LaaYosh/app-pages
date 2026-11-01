@@ -210,3 +210,30 @@ h2 {
   .hero { padding-top: 72px; }
   .grid { grid-template-columns: 1fr; }
 }
+
+/* Studio home: the featured app. */
+.featured-card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 18px;
+  padding: 26px 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: 28px;
+  color: var(--text);
+  transition: transform .18s ease;
+}
+.featured-card:hover { color: var(--text); transform: translateY(-2px); }
+.featured-card img { display: block; width: 84px; height: 84px; border-radius: 22.37%; }
+.featured-card h2 { margin: 0 0 6px; font-size: 1.6rem; }
+.featured-card p { margin: 0; color: var(--muted); }
+.featured-card .more { font-weight: 700; color: var(--accent); white-space: nowrap; }
+.featured-links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; font-size: 0.92rem; }
+
+@media (max-width: 760px) {
+  .featured-card { grid-template-columns: auto 1fr; padding: 22px; }
+  .featured-card .more { grid-column: 1 / -1; }
+}

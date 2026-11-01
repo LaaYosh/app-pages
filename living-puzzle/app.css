@@ -1,0 +1,27 @@
+/* Living Puzzle page: its accent colour and the frame-less screenshots.
+   The layout itself comes from ../styles.css and ../heft/heft.css. */
+
+body {
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    --accent: #2dd4bf;
+    --accent-hover: #5eead4;
+  }
+  .button.primary { color: #0b1020; }
+}
+
+.plain-shot {
+  display: block;
+  width: min(300px, 100%);
+  height: auto;
+  margin: 0 auto;
+  border-radius: 34px;
+  background: #0b0f1a;
+  box-shadow: 0 30px 70px rgba(15, 23, 42, 0.28);
+}
+
+.shot .plain-shot { width: 100%; border-radius: 28px; }
