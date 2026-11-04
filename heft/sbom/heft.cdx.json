@@ -1,0 +1,311 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:f903e9da-2bb3-4572-97cb-141971df640a",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-04T10:15:13Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "heft",
+      "name": "Heft – Photo Storage",
+      "version": "1.2.3",
+      "supplier": {
+        "name": "Tokodi Lajos (Tokodi Apps)"
+      },
+      "description": "iOS and iPadOS app that analyses an Apple Photos library on the device."
+    },
+    "manufacturer": {
+      "name": "Tokodi Lajos (Tokodi Apps)",
+      "address": {
+        "country": "HU",
+        "postalCode": "1064",
+        "locality": "Budapest",
+        "streetAddress": "Vörösmarty utca 73."
+      },
+      "contact": [
+        {
+          "email": "tokodilajos@gmail.com"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "build:flutter-sdk",
+        "value": "3.35.5"
+      },
+      {
+        "name": "build:dart-sdk",
+        "value": "3.9.2"
+      },
+      {
+        "name": "scope",
+        "value": "Runtime packages only; iOS platform frameworks and bundled data are out of scope."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/characters@1.4.0",
+      "name": "characters",
+      "version": "1.4.0",
+      "purl": "pkg:pub/characters@1.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/clock@1.1.2",
+      "name": "clock",
+      "version": "1.1.2",
+      "purl": "pkg:pub/clock@1.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/collection@1.19.1",
+      "name": "collection",
+      "version": "1.19.1",
+      "purl": "pkg:pub/collection@1.19.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/cupertino_icons@1.0.9",
+      "name": "cupertino_icons",
+      "version": "1.0.9",
+      "purl": "pkg:pub/cupertino_icons@1.0.9"
+    },
+    {
+      "type": "framework",
+      "bom-ref": "pkg:pub/flutter@3.35.5",
+      "name": "flutter",
+      "version": "3.35.5",
+      "purl": "pkg:pub/flutter@3.35.5"
+    },
+    {
+      "type": "framework",
+      "bom-ref": "pkg:pub/flutter_localizations@3.35.5",
+      "name": "flutter_localizations",
+      "version": "3.35.5",
+      "purl": "pkg:pub/flutter_localizations@3.35.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/intl@0.20.2",
+      "name": "intl",
+      "version": "0.20.2",
+      "purl": "pkg:pub/intl@0.20.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/material_color_utilities@0.11.1",
+      "name": "material_color_utilities",
+      "version": "0.11.1",
+      "purl": "pkg:pub/material_color_utilities@0.11.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/meta@1.16.0",
+      "name": "meta",
+      "version": "1.16.0",
+      "purl": "pkg:pub/meta@1.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/path@1.9.1",
+      "name": "path",
+      "version": "1.9.1",
+      "purl": "pkg:pub/path@1.9.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/platform@3.1.6",
+      "name": "platform",
+      "version": "3.1.6",
+      "purl": "pkg:pub/platform@3.1.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/plugin_platform_interface@2.1.8",
+      "name": "plugin_platform_interface",
+      "version": "2.1.8",
+      "purl": "pkg:pub/plugin_platform_interface@2.1.8"
+    },
+    {
+      "type": "framework",
+      "bom-ref": "pkg:pub/sky_engine@3.35.5",
+      "name": "sky_engine",
+      "version": "3.35.5",
+      "purl": "pkg:pub/sky_engine@3.35.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/sqflite@2.4.2",
+      "name": "sqflite",
+      "version": "2.4.2",
+      "purl": "pkg:pub/sqflite@2.4.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/sqflite_common@2.5.6",
+      "name": "sqflite_common",
+      "version": "2.5.6",
+      "purl": "pkg:pub/sqflite_common@2.5.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/sqflite_darwin@2.4.2",
+      "name": "sqflite_darwin",
+      "version": "2.4.2",
+      "purl": "pkg:pub/sqflite_darwin@2.4.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/sqflite_platform_interface@2.4.0",
+      "name": "sqflite_platform_interface",
+      "version": "2.4.0",
+      "purl": "pkg:pub/sqflite_platform_interface@2.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/synchronized@3.4.0",
+      "name": "synchronized",
+      "version": "3.4.0",
+      "purl": "pkg:pub/synchronized@3.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pub/vector_math@2.2.0",
+      "name": "vector_math",
+      "version": "2.2.0",
+      "purl": "pkg:pub/vector_math@2.2.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "heft",
+      "dependsOn": [
+        "pkg:pub/cupertino_icons@1.0.9",
+        "pkg:pub/flutter@3.35.5",
+        "pkg:pub/flutter_localizations@3.35.5",
+        "pkg:pub/intl@0.20.2",
+        "pkg:pub/sqflite@2.4.2"
+      ]
+    },
+    {
+      "ref": "pkg:pub/characters@1.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pub/clock@1.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pub/collection@1.19.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pub/cupertino_icons@1.0.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pub/flutter@3.35.5",
+      "dependsOn": [
+        "pkg:pub/characters@1.4.0",
+        "pkg:pub/collection@1.19.1",
+        "pkg:pub/material_color_utilities@0.11.1",
+        "pkg:pub/meta@1.16.0",
+        "pkg:pub/sky_engine@3.35.5",
+        "pkg:pub/vector_math@2.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:pub/flutter_localizations@3.35.5",
+      "dependsOn": [
+        "pkg:pub/flutter@3.35.5",
+        "pkg:pub/intl@0.20.2",
+        "pkg:pub/path@1.9.1"
+      ]
+    },
+    {
+      "ref": "pkg:pub/intl@0.20.2",
+      "dependsOn": [
+        "pkg:pub/clock@1.1.2",
+        "pkg:pub/meta@1.16.0",
+        "pkg:pub/path@1.9.1"
+      ]
+    },
+    {
+      "ref": "pkg:pub/material_color_utilities@0.11.1",
+      "dependsOn": [
+        "pkg:pub/collection@1.19.1"
+      ]
+    },
+    {
+      "ref": "pkg:pub/meta@1.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pub/path@1.9.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pub/platform@3.1.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pub/plugin_platform_interface@2.1.8",
+      "dependsOn": [
+        "pkg:pub/meta@1.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pub/sky_engine@3.35.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pub/sqflite@2.4.2",
+      "dependsOn": [
+        "pkg:pub/flutter@3.35.5",
+        "pkg:pub/path@1.9.1",
+        "pkg:pub/sqflite_common@2.5.6",
+        "pkg:pub/sqflite_darwin@2.4.2",
+        "pkg:pub/sqflite_platform_interface@2.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:pub/sqflite_common@2.5.6",
+      "dependsOn": [
+        "pkg:pub/meta@1.16.0",
+        "pkg:pub/path@1.9.1",
+        "pkg:pub/synchronized@3.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:pub/sqflite_darwin@2.4.2",
+      "dependsOn": [
+        "pkg:pub/flutter@3.35.5",
+        "pkg:pub/meta@1.16.0",
+        "pkg:pub/path@1.9.1",
+        "pkg:pub/sqflite_common@2.5.6",
+        "pkg:pub/sqflite_platform_interface@2.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:pub/sqflite_platform_interface@2.4.0",
+      "dependsOn": [
+        "pkg:pub/flutter@3.35.5",
+        "pkg:pub/meta@1.16.0",
+        "pkg:pub/platform@3.1.6",
+        "pkg:pub/plugin_platform_interface@2.1.8",
+        "pkg:pub/sqflite_common@2.5.6"
+      ]
+    },
+    {
+      "ref": "pkg:pub/synchronized@3.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pub/vector_math@2.2.0",
+      "dependsOn": []
+    }
+  ]
+}
