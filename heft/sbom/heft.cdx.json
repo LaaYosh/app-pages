@@ -1,15 +1,15 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:f903e9da-2bb3-4572-97cb-141971df640a",
+  "serialNumber": "urn:uuid:9a4627e4-1edb-4394-8345-251ad5ee45e1",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-04T10:15:13Z",
+    "timestamp": "2026-11-10T16:53:30Z",
     "component": {
       "type": "application",
       "bom-ref": "heft",
       "name": "Heft – Photo Storage",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "supplier": {
         "name": "Tokodi Lajos (Tokodi Apps)"
       },
