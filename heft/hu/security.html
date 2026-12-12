@@ -102,7 +102,7 @@
       <p>A biztonsági javítások — ahol technikailag lehetséges — a funkciófejlesztéstől külön jelennek meg. Ha egy sérülékenységet aktívan kihasználnak, azt a kiberreziliencia-rendelet szerint a hatóságnak is bejelentjük.</p>
 
       <h3>Összehangolt közzététel</h3>
-      <p>Kérjük, a fenti időt add meg a javításra, mielőtt részleteket hozol nyilvánosságra. A közzététel időpontjában megállapodunk, a javítás megjelenése után rövid közleményt teszünk közzé ezen az oldalon, és ha kéred, név szerint megköszönjük a bejelentést.</p>
+      <p>Kérjük, a fenti időt add meg a javításra, mielőtt részleteket hozol nyilvánosságra. A közzététel időpontjában megállapodunk, a javítás megjelenése után közleményt teszünk közzé ezen az oldalon (lásd lent: „Biztonsági közlemények”), és ha kéred, név szerint megköszönjük a bejelentést.</p>
 
       <h3>Jóhiszemű kutatás</h3>
       <p>Nem indítunk jogi lépést az olyan jóhiszemű kutatás miatt, amely csak a saját eszközödet, fiókodat és fotóidat használja, más adatához nem fér hozzá, nem módosítja és nem törli, nem rontja az App Store vagy az Apple szolgáltatásainak működését, és a megbeszélt időpont előtt nem kerül nyilvánosságra. Hibavadász-jutalom (bug bounty) nincs.</p>
@@ -118,13 +118,24 @@
       </ul>
       <p>Az Apple platform-keretrendszerei (iOS, Fotók, StoreKit, a rendszer SQLite-ja) és a beépített adatállományok nem szerepelnek összetevőként. A beépített településnevek forrása a GeoNames (geonames.org), CC BY 4.0 licenccel.</p>
 
+      <p>Minden kiadás előtt és legalább havonta ellenőrizzük ezeket az összetevőket, valamint a Heft építéséhez használt Flutter és Dart SDK-t a nyilvános sérülékenység-adatbázisokban. Ami a Heftet nem érinti, azt indoklással rögzítjük; ami érinti, azt a fenti vállalások szerint javítjuk.</p>
+
       <h2>Biztonsági közlemények</h2>
-      <p>Eddig nem érkezett és nem került javításra sérülékenység. A javított sérülékenységekről szóló közlemények ezen az oldalon jelennek meg.</p>
+      <p>Ha egy biztonsági frissítés megjelent, itt közleményt teszünk közzé. Minden közlemény tartalmazza:</p>
+      <ul>
+        <li>a sérülékenység leírását (és CVE-azonosítóját, ha kapott ilyet);</li>
+        <li>az érintett verziókat és azt a verziót, amely javítja — a sajátodat az App Store-oldalon és a Beállítások → Általános → iPhone-tárhely → Heft alatt látod;</li>
+        <li>a hatását és a súlyosságát (CVSS-pontszámmal, ha van);</li>
+        <li>közérthetően, hogy mit kell tenned — általában: frissítsd a Heftet az App Store-ból;</li>
+        <li>a dátumot, és ha kéri, a bejelentő nevét.</li>
+      </ul>
+      <p>A közleményt a frissítés megjelenésekor tesszük közzé. Csak akkor halasztjuk el, ha a közzététel nagyobb kockázatot jelentene a felhasználóknak, mint amennyit véd, és akkor is csak addig, amíg a felhasználóknak volt lehetőségük telepíteni a frissítést.</p>
+      <p><strong>Eddigi közlemények:</strong> nincs — a Heftben eddig nem érkezett és nem került javításra sérülékenység.</p>
 
       <h2>EU-megfelelőségi nyilatkozat</h2>
       <p>A kiberreziliencia-rendelet szerinti EU-megfelelőségi nyilatkozat 2027. december 11-től alkalmazandó, és ezen az oldalon lesz elérhető.</p>
 
-      <p class="muted">Utolsó frissítés: 2026. november 4.</p>
+      <p class="muted">Utolsó frissítés: 2026. december 12.</p>
     </article>
   </main>
 
